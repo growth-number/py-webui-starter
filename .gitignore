@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# PyInstaller 输出
+dist/
+build/
+*.spec
+!PyWebUI-Starter.spec

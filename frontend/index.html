@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyWebUI Starter</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 PyWebUI Starter</h1>
+            <p>Python逻辑 + Web技术UI = 跨平台桌面应用</p>
+            <div class="badge">by growth-number</div>
+        </header>
+
+        <main>
+            <div class="tool-card">
+                <h2>JSON 格式化工具</h2>
+                <div class="input-group">
+                    <textarea id="jsonInput" placeholder="在此粘贴JSON..."></textarea>
+                </div>
+                <div class="buttons">
+                    <button onclick="formatJSON()" class="btn primary">✨ 格式化</button>
+                    <button onclick="minifyJSON()" class="btn secondary">🗜️ 压缩</button>
+                    <button onclick="clearAll()" class="btn danger">🗑️ 清空</button>
+                </div>
+                <div class="output-group">
+                    <textarea id="jsonOutput" readonly placeholder="结果将显示在这里..."></textarea>
+                </div>
+                <div id="status" class="status"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Python + FastAPI + Webview</p>
+        </footer>
+    </div>
+    <script src="/js/api-bridge.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
